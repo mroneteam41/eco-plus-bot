@@ -1,0 +1,4 @@
+.env
+.venv/
+bot_data.db
+__pycache__/
